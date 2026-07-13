@@ -123,6 +123,13 @@ Findings from security reviews across DeFi, lending, and DAO protocols on Code4r
 
 ### 🔥 Extended Stats (includes private repos)
 <!--START_SECTION:stats-->
+```text
+Repos:              36  (contributed: 36)
+Stars earned:        1
+Commits (mine):    289
+Followers:          12
+Lines of code:  394,278  (+423,565 / -29,287)
+```
 <!--END_SECTION:stats-->
 
 ---

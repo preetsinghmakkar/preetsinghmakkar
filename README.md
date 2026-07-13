@@ -121,6 +121,12 @@ Findings from security reviews across DeFi, lending, and DAO protocols on Code4r
 
 ---
 
+### 🔥 Extended Stats (includes private repos)
+<!--START_SECTION:stats-->
+<!--END_SECTION:stats-->
+
+---
+
 ### 🏆 Trophies
 ![](https://github-profile-trophy.vercel.app/?username=preetsinghmakkar&theme=gruvbox&no-frame=true&row=1&column=7)
 
@@ -136,7 +142,5 @@ Findings from security reviews across DeFi, lending, and DAO protocols on Code4r
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake-dark.svg">
   <img alt="contribution snake animation" src="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake.svg">
 </picture>
-
-> Generated automatically by the `snake.yml` workflow — it needs to run once (push to `main` or trigger it manually from the Actions tab) before the image appears, since it publishes to an `output` branch.
 
 ---

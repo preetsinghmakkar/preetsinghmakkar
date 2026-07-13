@@ -1,39 +1,61 @@
-# 💫 About Me:
-<img align="right" height="150" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWh0bzFjbWNpcmQ2MTRrbmliZ3Y4eXl0M3ZvZXE1aDRydXVzanNjaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Rpl1sod1vCXK0L2SUN/giphy.gif" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=Preet%20Singh&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Blockchain%20Protocol%20Engineer%20%7C%20Founder%20%40%20RevvFi&descAlignY=56&descSize=20&animation=fadeIn" width="100%"/>
+</p>
 
-Hi, I'm Preet Singh — a passionate **Full Stack Developer** and **Web3 Auditor** with 2+ years of experience building decentralized applications and over 6 months of experience in smart contract auditing.
+<p align="center">
+  <a href="https://www.preetsingh.tech/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=4A90E2&center=true&vCenter=true&width=650&lines=Blockchain+Protocol+Engineer;Founder+%26+CEO+%40+RevvFi;Web3+Security+Researcher+(as+RaOne);Solidity+%7C+Rust+%7C+Go+%7C+C%2B%2B;Aspiring+Infra+%2F+Principal+Engineer" alt="Typing SVG" />
+  </a>
+</p>
 
-From shipping production-ready dApps to diving deep into smart contract vulnerabilities, I bridge the world of scalable frontend/backend systems with the security-first mindset of blockchain development. I work across **Ethereum**, **Solana**, and bring in DevOps best practices using **Docker**, **AWS**, and modern CI/CD pipelines.
+Hi, I'm **Preet Singh** — a Blockchain Protocol Engineer and Web3 Security Researcher architecting secure, scalable decentralized systems across **EVM Layer 1/L2** and the **Cosmos** ecosystem. I'm the **Founder & CEO of [RevvFi](https://revvfi.xyz)**, a peer-to-peer lending protocol I'm building from the ground up — smart contracts, infra, and all.
+
+Outside of RevvFi, I break protocols for a living: I've found **1 High + 4 Medium** severity vulnerabilities auditing DeFi protocols through **Code4rena, Sherlock, and Cantina**, under the alias **RaOne**.
+
+Right now I'm going deeper into **Rust and C++** to move from application-layer Web3 work toward **systems and infrastructure engineering** — validator infra, IBC integrations, and the lower-level plumbing of chains themselves. Long-term, I'm aiming to grow into an **Infra / Principal Engineer** role.
 
 ---
 
 🌐 **Current Focus:**
-- 🚀 **Web3 Development**: Building scalable, secure dApps using Solidity, Rust, and full stack frameworks.
-- 🔍 **Smart Contract Auditing**: Specializing in finding vulnerabilities in DeFi, staking, and DAO protocols.
-- 🔧 **DevOps & Infra**: Automating deployments with Docker, AWS, and CI/CD workflows.
-- 🧠 **AI x Web3**: Exploring LLMs to power auditing bots and intelligent code tools.
+- 🏗️ **Building RevvFi**: Isolated lending markets with Dutch-auction liquidations, dynamic interest-rate discovery, and NFT-backed positions (Solidity/Foundry, 98.4% test coverage).
+- 🔗 **Cosmos & Systems**: Vesper Interchain — a sovereign chain bridging IBC collateral with EVM DeFi, built on Cosmos SDK/Go with a USDX stablecoin and EVM precompiles.
+- 🔍 **Security Research**: Auditing DeFi, DAO, and staking protocols; ranked on Code4rena leaderboards.
+- 🦀 **Leveling Up**: Rust and C++, with an eye on infra/protocol-engineering roles.
 
 ---
 
-💡 **Interests:**
-- Blockchain architecture & protocol-level design  
-- Full stack app development with focus on performance & DX  
-- Building AI agents for smart contract analysis  
-- OSS contributions & helping devs secure their protocols  
+💼 **Experience:**
+
+| Role | Company | Period |
+|---|---|---|
+| Smart Contract Engineer | iTechnolabs | Feb 2026 – Present |
+| Web3 Security Researcher | Code4rena · Cantina · Sherlock | Feb 2025 – Jan 2026 |
+| Full Stack Blockchain Engineer | Ungate.io | Sep 2024 – Feb 2025 |
+
+At iTechnolabs I built **FollowMe Core**, a 9-contract brand-management protocol, using UUPS/TransparentUpgradeableProxy upgrade patterns, ERC20/ERC4626 tokenomics, vesting systems, and role-based access control — backed by a 150-test Foundry suite. At Ungate.io I engineered secure multi-chain wallet infrastructure with transaction authorization and signature-validation workflows.
 
 ---
 
-## 🧪 Smart Contract Audit Findings - *as Raone*
-During my auditing journey under the alias **Raone**, I contributed to several real-world security reviews across DeFi, DAOs, and staking protocols. Here's a snapshot of vulnerabilities I discovered:
+🚀 **Featured Projects:**
 
+- **[RevvFi Protocol](https://revvfi.xyz)** ([@RevvFi](https://github.com/RevvFi)) — Peer-to-peer lending protocol with dynamic interest-rate discovery, Dutch-auction liquidations, and NFT-backed positions. 98.4% test coverage. *Solidity, Foundry, Chainlink, ERC-721, OpenZeppelin.*
+- **[Vesper Interchain](https://github.com/Vesper-Interchain)** — Sovereign Cosmos SDK chain bridging IBC-native collateral with EVM-compatible DeFi, with an automated-liquidation USDX stablecoin protocol. *Cosmos SDK, Go, IBC, Ethermint, CometBFT, Solidity.*
+- **[TokenMaker](https://github.com/preetsinghmakkar/TokenMaker)** — Full-stack ERC20 token generation platform with customizable tokenomics. *Next.js, TypeScript, Solidity, Foundry, RainbowKit, Wagmi.*
 
-| Protocol           | Findings                             |
-|--------------------|--------------------------------------|
-| **Silo Finance**    | 🟠 1 Medium, 🟡 1 Low                  |
-| **Virtuals Protocol** | 🔴 1 High, 🟠 1 Medium, 🟡 1 Low        |
-| **Jigsaw**          | 🔴 1 High, 🔵 2 Informational          |
-| **Liquid RON**      | 🟠 1 Medium                           |
-| **Badger DAO**      | 🟡 3 Low                              |
+---
+
+## 🧪 Security Audit Findings — *as RaOne*
+
+Findings from security reviews across DeFi, lending, and DAO protocols on Code4rena, Sherlock, and Cantina:
+
+| Protocol | Platform | Findings |
+|---|---|---|
+| **Virtuals Protocol** | Code4rena | 🔴 1 High — `PublicContributionNft::mint` lacked access control |
+| **Aegis.im YUSD** | Sherlock | 🔴 1 High — Collateral misappropriation in fund management |
+| **Silo Finance** | Code4rena | 🟠 1 Medium, 🟡 1 Low — Missing slippage/deadline protections |
+| **Liquid Ron** | Code4rena | 🟠 1 Medium — Incorrect operator authorization logic |
+| **Jigsaw Protocol** | Cantina | 🟠 1 Medium, 🔵 2 Informational — Liquidation incentive elimination |
+| **Badger DAO** | — | 🟡 3 Low |
 
 > Severity Legend: 🔴 High · 🟠 Medium · 🟡 Low · 🔵 Informational
 
@@ -51,35 +73,43 @@ During my auditing journey under the alias **Raone**, I contributed to several r
 ---
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/preet-singh-a65967302/) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/DazaiOnchain) 
+[![Website](https://img.shields.io/badge/preetsingh.tech-black?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.preetsingh.tech/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/preet-singh-a65967302/)
+[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/RaOne_0xDev)
 
 ---
 
 # 💻 Tech Stack:
-**Web3 & Blockchain:**  
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) 
-![Ethereum](https://img.shields.io/badge/Ethereum-%23363636.svg?style=for-the-badge&logo=Ethereum&logoColor=white) 
-![Solana](https://img.shields.io/badge/Solana-%23363636.svg?style=for-the-badge&logo=Solana&logoColor=white) 
+**Web3 & Blockchain:**
+![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-%23363636.svg?style=for-the-badge&logo=Ethereum&logoColor=white)
+![Foundry](https://img.shields.io/badge/Foundry-%23000000.svg?style=for-the-badge&logo=rust&logoColor=orange)
+![Cosmos](https://img.shields.io/badge/Cosmos%20SDK-2E3148?style=for-the-badge&logo=cosmos&logoColor=white)
+![IBC](https://img.shields.io/badge/IBC%20Protocol-6F2DBD?style=for-the-badge)
+
+**Security & Auditing:**
+![Slither](https://img.shields.io/badge/Slither-333333?style=for-the-badge)
+![Echidna](https://img.shields.io/badge/Echidna-4B0082?style=for-the-badge)
+![Aderyn](https://img.shields.io/badge/Aderyn-6E56CF?style=for-the-badge)
+![Halmos](https://img.shields.io/badge/Halmos-2E8B57?style=for-the-badge)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=hardhat&logoColor=black)
+
+**Systems & Languages:**
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-**Frontend / Backend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)  
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+**Frontend / Backend:**
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 
-**Languages:**  
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)  
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-**DevOps & Tools:**  
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white) 
+**DevOps & Tools:**
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ---
@@ -91,7 +121,22 @@ During my auditing journey under the alias **Raone**, I contributed to several r
 
 ---
 
+### 🏆 Trophies
+![](https://github-profile-trophy.vercel.app/?username=preetsinghmakkar&theme=gruvbox&no-frame=true&row=1&column=7)
+
+---
+
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=preetsinghmakkar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+
+### 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake-dark.svg">
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake.svg">
+</picture>
+
+> Generated automatically by the `snake.yml` workflow — it needs to run once (push to `main` or trigger it manually from the Actions tab) before the image appears, since it publishes to an `output` branch.
 
 ---

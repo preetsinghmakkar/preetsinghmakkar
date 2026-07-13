@@ -120,27 +120,3 @@ Findings from security reviews across DeFi, lending, and DAO protocols on Code4r
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=preetsinghmakkar&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-
-### 🔥 Extended Stats (includes private repos)
-<!--START_SECTION:stats-->
-<!--END_SECTION:stats-->
-
----
-
-### 🏆 Trophies
-![](https://github-profile-trophy.vercel.app/?username=preetsinghmakkar&theme=gruvbox&no-frame=true&row=1&column=7)
-
----
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=preetsinghmakkar&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-### 🐍 Contribution Snake
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake-dark.svg">
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/preetsinghmakkar/preetsinghmakkar/output/github-contribution-grid-snake.svg">
-</picture>
-
----
